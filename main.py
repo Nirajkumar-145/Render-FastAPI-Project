@@ -6,3 +6,5 @@ def home():
     return{
         "message":"Hello from FastAPI"
     }
+
+
