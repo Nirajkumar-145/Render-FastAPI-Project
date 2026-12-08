@@ -1,0 +1,5 @@
+# jo hame github pe post nahi karna hai wo gitignore me likhate hai
+
+venv/
+.env
+__pycache__
